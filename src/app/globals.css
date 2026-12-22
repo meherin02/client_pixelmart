@@ -91,6 +91,22 @@ h1 { max-width: 650px; margin: 14px 0 18px; font-size: clamp(2.6rem, 6vw, 4.6rem
 .auth-submit { width: 100%; margin-top: 3px; }
 .auth-switch { text-align: center; font-size: .92rem; }
 .auth-switch a { color: var(--accent); font-weight: 700; }
+.stack-form { display: grid; gap: 15px; }
+.stack-form label { display: grid; gap: 7px; font-size: .92rem; font-weight: 700; }
+.stack-form input, .stack-form textarea { min-height: 45px; width: 100%; padding: 11px 12px; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--ink); resize: vertical; }
+.application-status { padding: 14px; border-radius: 12px; background: #f2effb; color: var(--ink); }
+.application-status p { margin: 7px 0 0; color: var(--muted); }
+.application-list { display: grid; gap: 15px; margin-top: 24px; }
+.application-card { padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: white; }
+.application-card h2 { margin: 0; font-size: 1.18rem; }
+.application-card p { line-height: 1.6; color: var(--muted); }
+.application-top { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+.status-pill { border-radius: 999px; padding: 6px 11px; background: #f0f1f5; color: #454b5c; font-size: .8rem; text-transform: capitalize; }
+.status-pill.pending { background: #fff4d5; color: #805a00; }
+.status-pill.approved { background: #dcf7e9; color: #17643e; }
+.status-pill.rejected { background: #ffe8e8; color: #952f2f; }
+.decision-actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.reject-button { background: #fff0f0; color: #a32828; }
 .form-error { padding: 11px 13px; border-radius: 10px; background: #fff0f0; color: #a32828 !important; font-size: .9rem; }
 .optional, .password-hint { color: var(--muted); font-weight: 400; font-size: .82rem; }
 .password-hint.invalid { color: #a32828; }
