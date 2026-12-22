@@ -106,6 +106,11 @@ h1 { max-width: 650px; margin: 14px 0 18px; font-size: clamp(2.6rem, 6vw, 4.6rem
 .status-pill.approved { background: #dcf7e9; color: #17643e; }
 .status-pill.rejected { background: #ffe8e8; color: #952f2f; }
 .decision-actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
+.product-form { max-width: 760px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 24px; }
+.product-form label { display: grid; gap: 7px; font-size: .9rem; font-weight: 700; }
+.product-form label:has(textarea), .product-form label:has(input[type="file"]), .product-form > button, .product-form > .form-error { grid-column: 1 / -1; }
+.product-form input, .product-form textarea, .product-form select { min-height: 44px; width: 100%; border: 1px solid var(--line); border-radius: 10px; background: white; color: var(--ink); padding: 10px 12px; }
+.product-form input[type="file"] { padding: 9px; }
 .reject-button { background: #fff0f0; color: #a32828; }
 .form-error { padding: 11px 13px; border-radius: 10px; background: #fff0f0; color: #a32828 !important; font-size: .9rem; }
 .optional, .password-hint { color: var(--muted); font-weight: 400; font-size: .82rem; }
@@ -124,6 +129,8 @@ h1 { max-width: 650px; margin: 14px 0 18px; font-size: clamp(2.6rem, 6vw, 4.6rem
   .tiles { grid-template-columns: 1fr; }
   .product-grid { grid-template-columns: 1fr; }
   .catalog-controls > * { flex: 1 1 40%; min-width: 0; }
+  .product-form { grid-template-columns: 1fr; }
+  .product-form label:has(textarea), .product-form label:has(input[type="file"]), .product-form > button, .product-form > .form-error { grid-column: auto; }
   .footer-row { align-items: flex-start; flex-direction: column; }
   .footer-links { flex-wrap: wrap; }
 }
