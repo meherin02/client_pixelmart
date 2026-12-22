@@ -1,0 +1,11 @@
+"use client";
+import Link from "next/link";
+import { useEffect,useState } from "react";
+import { authClient } from "@/lib/auth-client";
+import { authenticatedFetch } from "@/lib/auth-api";
+type Sale={orderId:string;purchaseDate:string;productId:string;productName:string;quantity:number;grossCents:number;commissionCents:number;netCents:number};
+export default function SellerSalesPage(){const session=authClient.useSession();const [sales,setSales]=useState<Sale[]>([]);const [error,setError]=useState("");
+useEffect(()=>{if(!session.isPending&&session.data?.user)void authenticatedFetch("/dashboard/seller/sales").then(async r=>{const body=await r.json() as {sales?:Sale[];message?:string};if(!r.ok)throw new Error(body.message);setSales(body.sales??[])}).catch(e=>setError(e instanceof Error?e.message:"Sales could not load."));},[session.isPending,session.data?.user]);
+if(session.isPending)return <main className="container" style={{paddingBlock:40}}>Loading sales…</main>;const role=(session.data?.user as {role?:string}|undefined)?.role;if(!session.data?.user||role!=="seller")return <main className="empty-page"><div><h1 style={{fontSize:"2.4rem"}}>Seller access required</h1><Link className="button" href="/dashboard">Dashboard</Link></div></main>;
+return <main className="container" style={{paddingBlock:42}}><span className="eyebrow">Creator workspace</span><h1 style={{fontSize:"clamp(2rem,5vw,3rem)"}}>Sales & earnings</h1><p style={{color:"var(--muted)"}}>Figures reflect verified paid orders. Platform commission is 10%.</p>{error&&<p className="form-error">{error}</p>}{sales.length?<div className="application-list">{sales.map((sale,i)=><article className="application-card" key={`${sale.orderId}-${sale.productId}-${i}`}><div className="application-top"><div><h2>{sale.productName}</h2><p>Order {sale.orderId} · {new Date(sale.purchaseDate).toLocaleDateString()} · Quantity {sale.quantity}</p></div><strong>${(sale.netCents/100).toFixed(2)} net</strong></div><p>Gross ${(sale.grossCents/100).toFixed(2)} · Commission ${(sale.commissionCents/100).toFixed(2)}</p></article>)}</div>:!error&&<div className="empty-page" style={{minHeight:220}}><div><h2>No paid sales yet</h2><p>Your verified sales will appear here.</p></div></div>}</main>}
+
