@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Presentation Templates cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e3d4a"/><stop offset="1" stop-color="#1e3d4a" stop-opacity=".78"/></linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#e4eeeb" opacity=".18"/></pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <circle cx="700" cy="80" r="160" fill="#c45737" opacity=".18"/>
+  <circle cx="80" cy="540" r="120" fill="#e4eeeb" opacity=".1"/>
+  
+        <rect x="110" y="155" width="440" height="260" rx="16" fill="#e4eeeb" transform="rotate(-5 330 285)"/>
+        <rect x="250" y="135" width="440" height="270" rx="16" fill="#e4eeeb"/>
+        <rect x="285" y="175" width="190" height="20" rx="8" fill="#1e3d4a" opacity=".8"/>
+        <rect x="285" y="212" width="320" height="11" rx="5" fill="#1e3d4a" opacity=".3"/>
+        <rect x="285" y="234" width="270" height="11" rx="5" fill="#1e3d4a" opacity=".3"/>
+        <rect x="285" y="278" width="160" height="82" rx="12" fill="#c45737"/>
+        <rect x="465" y="278" width="160" height="82" rx="12" fill="#1e3d4a" opacity=".18"/>
+  <rect x="44" y="44" width="220" height="38" rx="19" fill="#e4eeeb" opacity=".94"/>
+  <text x="64" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#1e3d4a" letter-spacing="1">PRESENTATION TEMPLATES</text>
+  <rect x="44" y="520" width="120" height="7" rx="3" fill="#c45737"/>
+</svg>

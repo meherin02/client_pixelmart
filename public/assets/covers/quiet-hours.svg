@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Illustrations cover">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3c5a52"/><stop offset="1" stop-color="#3c5a52" stop-opacity=".78"/></linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#f7dfd0" opacity=".18"/></pattern>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#dots)"/>
+  <circle cx="700" cy="80" r="160" fill="#e6a15c" opacity=".18"/>
+  <circle cx="80" cy="540" r="120" fill="#f7dfd0" opacity=".1"/>
+  
+        <circle cx="540" cy="215" r="92" fill="#e6a15c" opacity=".9"/>
+        <path d="M90 430 C220 320 320 470 460 350 C560 270 650 360 710 330 L710 500 L90 500 Z" fill="#f7dfd0" opacity=".9"/>
+        <path d="M90 465 C240 390 360 490 520 410 C600 375 660 420 710 400 L710 500 L90 500 Z" fill="#3c5a52" opacity=".45"/>
+        <rect x="145" y="150" width="130" height="170" rx="65" fill="#f7dfd0" opacity=".55"/>
+  <rect x="44" y="44" width="220" height="38" rx="19" fill="#f7dfd0" opacity=".94"/>
+  <text x="64" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#3c5a52" letter-spacing="1">ILLUSTRATIONS</text>
+  <rect x="44" y="520" width="120" height="7" rx="3" fill="#e6a15c"/>
+</svg>

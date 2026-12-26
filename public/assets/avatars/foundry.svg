@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="foundry avatar">
+  <rect width="160" height="160" rx="80" fill="#c45737"/>
+  <circle cx="120" cy="36" r="42" fill="#fbeae3" opacity=".16"/>
+  <text x="80" y="98" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#fbeae3">FS</text>
+</svg>
