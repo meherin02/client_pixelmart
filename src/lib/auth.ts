@@ -14,8 +14,9 @@ export const auth = betterAuth({
   appName: "PixelMart",
   baseURL,
   secret: process.env.BETTER_AUTH_SECRET,
+  trustedOrigins: [baseURL],
   database: mongodbAdapter(database, { client: authMongoClient }),
-  emailAndPassword: { enabled: true, minPasswordLength: 6, maxPasswordLength: 128 },
+  emailAndPassword: { enabled: true, minPasswordLength: 6, maxPasswordLength: 128, autoSignIn: true },
   socialProviders: process.env.GOOGLE_CLIENT_ID && process.env.GOOGLE_CLIENT_SECRET ? {
     google: {
       clientId: process.env.GOOGLE_CLIENT_ID,
@@ -26,6 +27,8 @@ export const auth = betterAuth({
     additionalFields: {
       role: { type: "string", required: true, defaultValue: "buyer", input: false },
       accountStatus: { type: "string", required: true, defaultValue: "active", input: false },
+      phone: { type: "string", required: false, defaultValue: "", input: false },
+      bio: { type: "string", required: false, defaultValue: "", input: false },
     },
   },
   plugins: [jwt({
@@ -33,8 +36,11 @@ export const auth = betterAuth({
       issuer: baseURL,
       audience: baseURL,
       expirationTime: "15m",
-      definePayload: ({ user }) => ({ sub: user.id, email: user.email, role: user.role }),
+      definePayload: ({ user }) => ({
+        sub: user.id,
+        email: user.email,
+        role: (user as { role?: string }).role ?? "buyer",
+      }),
     },
   })],
 });
-
